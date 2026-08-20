@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+<rect width="900" height="380" fill="#ffffff"/>
+<text x="20" y="34" font-size="18" fill="#222">soft-bg 护眼预设色板（浅色 / 深色 × 画布 / 侧栏）</text>
+<text x="20" y="116" font-size="15" fill="#333">暖纸</text>
+<rect x="170" y="84" width="70" height="50" rx="4" fill="#f5f0e6" stroke="#bbb" stroke-width="1"/>
+<text x="205" y="154" font-size="13" fill="#555" text-anchor="middle">浅色画布</text>
+<text x="205" y="172" font-size="13" fill="#333" text-anchor="middle">#f5f0e6</text>
+<rect x="342" y="84" width="70" height="50" rx="4" fill="#ece5d8" stroke="#bbb" stroke-width="1"/>
+<text x="377" y="154" font-size="13" fill="#555" text-anchor="middle">浅色侧栏</text>
+<text x="377" y="172" font-size="13" fill="#333" text-anchor="middle">#ece5d8</text>
+<rect x="514" y="84" width="70" height="50" rx="4" fill="#1d1b16" stroke="#666" stroke-width="1"/>
+<text x="549" y="154" font-size="13" fill="#555" text-anchor="middle">深色画布</text>
+<text x="549" y="172" font-size="13" fill="#333" text-anchor="middle">#1d1b16</text>
+<rect x="686" y="84" width="70" height="50" rx="4" fill="#232019" stroke="#666" stroke-width="1"/>
+<text x="721" y="154" font-size="13" fill="#555" text-anchor="middle">深色侧栏</text>
+<text x="721" y="172" font-size="13" fill="#333" text-anchor="middle">#232019</text>
+<text x="20" y="226" font-size="15" fill="#333">护眼绿</text>
+<rect x="170" y="194" width="70" height="50" rx="4" fill="#dfe9dc" stroke="#bbb" stroke-width="1"/>
+<text x="205" y="264" font-size="13" fill="#555" text-anchor="middle">浅色画布</text>
+<text x="205" y="282" font-size="13" fill="#333" text-anchor="middle">#dfe9dc</text>
+<rect x="342" y="194" width="70" height="50" rx="4" fill="#d4e0d0" stroke="#bbb" stroke-width="1"/>
+<text x="377" y="264" font-size="13" fill="#555" text-anchor="middle">浅色侧栏</text>
+<text x="377" y="282" font-size="13" fill="#333" text-anchor="middle">#d4e0d0</text>
+<rect x="514" y="194" width="70" height="50" rx="4" fill="#171c16" stroke="#666" stroke-width="1"/>
+<text x="549" y="264" font-size="13" fill="#555" text-anchor="middle">深色画布</text>
+<text x="549" y="282" font-size="13" fill="#333" text-anchor="middle">#171c16</text>
+<rect x="686" y="194" width="70" height="50" rx="4" fill="#1e241c" stroke="#666" stroke-width="1"/>
+<text x="721" y="264" font-size="13" fill="#555" text-anchor="middle">深色侧栏</text>
+<text x="721" y="282" font-size="13" fill="#333" text-anchor="middle">#1e241c</text>
+<text x="20" y="336" font-size="15" fill="#333">柔和灰</text>
+<rect x="170" y="304" width="70" height="50" rx="4" fill="#ececec" stroke="#bbb" stroke-width="1"/>
+<text x="205" y="374" font-size="13" fill="#555" text-anchor="middle">浅色画布</text>
+<text x="205" y="392" font-size="13" fill="#333" text-anchor="middle">#ececec</text>
+<rect x="342" y="304" width="70" height="50" rx="4" fill="#e2e2e2" stroke="#bbb" stroke-width="1"/>
+<text x="377" y="374" font-size="13" fill="#555" text-anchor="middle">浅色侧栏</text>
+<text x="377" y="392" font-size="13" fill="#333" text-anchor="middle">#e2e2e2</text>
+<rect x="514" y="304" width="70" height="50" rx="4" fill="#181818" stroke="#666" stroke-width="1"/>
+<text x="549" y="374" font-size="13" fill="#555" text-anchor="middle">深色画布</text>
+<text x="549" y="392" font-size="13" fill="#333" text-anchor="middle">#181818</text>
+<rect x="686" y="304" width="70" height="50" rx="4" fill="#1e1e1e" stroke="#666" stroke-width="1"/>
+<text x="721" y="374" font-size="13" fill="#555" text-anchor="middle">深色侧栏</text>
+<text x="721" y="392" font-size="13" fill="#333" text-anchor="middle">#1e1e1e</text>
+</svg>
